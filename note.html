@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Notepad with Context Search</title>
+  <link rel="stylesheet" href="note.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>📝 Smart Notepad & Search</h1>
+
+    
+    <div class="card">
+      <h2>Create New Note</h2>
+      <input type="text" id="noteTitle" placeholder="Note Title (e.g. Project Details)">
+      <textarea id="noteContent" rows="6" placeholder="Write your note here... (Press enter for new lines)"></textarea>
+      <button id="saveNoteBtn">Save Note</button>
+    </div>
+
+
+    <div class="card">
+      <h2>🔍 Search in Saved Notes</h2>
+      <p class="hint">Shows matching line with 2 lines before and 2 lines after.</p>
+      <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Enter keyword to search...">
+        <button id="searchBtn">Search</button>
+        <button id="clearSearchBtn" class="secondary-btn">Show All Notes</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Your Notes / Search Results</h2>
+      <div id="notesContainer"></div>
+    </div>
+  </div>
+
+  <script src="note.js"></script>
+</body>
+</html>
